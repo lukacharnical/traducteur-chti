@@ -1,0 +1,1 @@
+let d={};fetch('data/dictionnaire.json').then(r=>r.json()).then(j=>d=j);function tr(){let x=document.getElementById('t').value.toLowerCase();for(let k in d){x=x.replaceAll(k,d[k])}document.getElementById('r').textContent=x;}
